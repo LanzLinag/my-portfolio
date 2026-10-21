@@ -169,8 +169,7 @@ export default function Home() {
             <p className="mt-2 text-gray-300">
               Agentic RAG over ~6,000 Billboard Hot 100 songs. A LangChain agent with a local LLM (Ollama) routes each
               question to semantic search (sentence-transformers, PostgreSQL/pgvector), exact-word SQL search, or word
-              statistics. Served through FastAPI with an n8n chat workflow and a Streamlit interface; tool routing
-              tested on a 17-question set (17/17 across 3 runs).
+              statistics. Served through FastAPI with an n8n chat workflow and a Streamlit interface.
             </p>
           </a>
 
@@ -189,16 +188,17 @@ export default function Home() {
             </p>
           </a>
 
-          <a
-            href="https://github.com/LanzLinag"
+                    <a
+            href="https://github.com/LanzLinag/Lyrics-Analysis"
             target="_blank"
             rel="noopener noreferrer"
             className="p-6 bg-gray-800 rounded-xl hover:bg-gray-700 transition flex flex-col items-start border border-gray-700"
           >
             <FaChartBar className="text-3xl text-green-400 mb-4" />
-            <h3 className="font-bold text-xl text-white">Video Game Sales Analysis (2026)</h3>
+            <h3 className="font-bold text-xl text-white">Lyrics Analysis (2026)</h3>
             <p className="mt-2 text-gray-300">
-              Analyzed 16,000+ sales rows using SQL queries and Excel pivot tables to surface regional and genre trends across platforms.
+              Cleaned and analyzed lyrics of 6,000+ Billboard Hot 100 songs (1946-2022) with Python, pandas, Matplotlib, and Seaborn.
+              Found that "love" appears in 56.4% of songs, and that its share has declined since 1990 as lyrical vocabulary diversified.
             </p>
           </a>
 
