@@ -198,7 +198,7 @@ export default function Home() {
             <h3 className="font-bold text-xl text-white">Lyrics Analysis (2026)</h3>
             <p className="mt-2 text-gray-300">
               Cleaned and analyzed lyrics of 6,000+ Billboard Hot 100 songs (1946-2022) with Python, pandas, Matplotlib, and Seaborn.
-              Found that "love" appears in 56.4% of songs, and that its share has declined since 1990 as lyrical vocabulary diversified.
+              Found that &ldquo;love&rdquo; appears in 56.4% of songs, and that its share has declined since 1990 as lyrical vocabulary diversified.
             </p>
           </a>
 
