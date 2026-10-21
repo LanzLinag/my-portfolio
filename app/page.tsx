@@ -203,7 +203,7 @@ export default function Home() {
           </a>
 
           <a
-            href="https://github.com/LanzLinag"
+            href="https://github.com/LanzLinag/PathFindr"
             target="_blank"
             rel="noopener noreferrer"
             className="p-6 bg-gray-800 rounded-xl hover:bg-gray-700 transition flex flex-col items-start border border-gray-700"
