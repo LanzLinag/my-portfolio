@@ -10,6 +10,9 @@ import {
   FaFileExcel,
   FaDatabase,
   FaDocker,
+  FaRobot,
+  FaServer,
+  FaProjectDiagram,
 } from "react-icons/fa";
 import {
   SiDjango,
@@ -48,9 +51,10 @@ export default function Home() {
         <h2 className="text-3xl font-semibold mb-4 text-blue-400">🚀 About Me</h2>
         <p className="text-lg leading-relaxed text-gray-300">
           Computer Engineering graduate specializing in AI, machine learning, and data analytics.
-          Proven hands-on experience developing Retrieval-Augmented Generation (RAG) applications using
-          vector databases (pgvector), local LLMs, and Python, alongside computer vision model training (YOLOv8)
-          and full-stack web development (Django/React). Proficient in data extraction, cleaning, and analysis using SQL, pandas, and Excel.
+          Proven hands-on experience building an agentic Retrieval-Augmented Generation (RAG) application
+          with LangChain, vector databases (pgvector), and local LLMs, served through FastAPI and automated
+          with n8n, alongside computer vision model training (YOLOv8) and full-stack web development
+          (Django/React). Proficient in data extraction, cleaning, and analysis using SQL, pandas, and Excel.
         </p>
       </section>
 
@@ -59,10 +63,13 @@ export default function Home() {
         <h2 className="text-3xl font-semibold mb-8 text-center text-blue-400">
           🛠 Technical Skills
         </h2>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-center text-lg max-w-5xl mx-auto">
+        <div className="grid grid-cols-2 md:grid-cols-3 gap-6 text-center text-lg max-w-5xl mx-auto">
           {/* AI & ML */}
           <div className="flex flex-col items-center">
             <FaBrain className="text-4xl text-purple-400 mb-2" /> Prompt Engineering & RAG
+          </div>
+          <div className="flex flex-col items-center">
+            <FaRobot className="text-4xl text-pink-400 mb-2" /> LangChain Agents & Ollama
           </div>
           <div className="flex flex-col items-center">
             <SiPostgresql className="text-4xl text-blue-400 mb-2" /> pgvector / Supabase
@@ -90,6 +97,9 @@ export default function Home() {
 
           {/* Web & Backend */}
           <div className="flex flex-col items-center">
+            <FaServer className="text-4xl text-teal-400 mb-2" /> FastAPI
+          </div>
+          <div className="flex flex-col items-center">
             <SiDjango className="text-4xl text-green-500 mb-2" /> Django & REST
           </div>
           <div className="flex flex-col items-center">
@@ -103,6 +113,9 @@ export default function Home() {
           </div>
 
           {/* Tools */}
+          <div className="flex flex-col items-center">
+            <FaProjectDiagram className="text-4xl text-rose-400 mb-2" /> n8n Automation
+          </div>
           <div className="flex flex-col items-center">
             <FaDocker className="text-4xl text-blue-400 mb-2" /> Docker
           </div>
@@ -146,15 +159,18 @@ export default function Home() {
         </h2>
         <div className="grid gap-8 md:grid-cols-2">
           <a
-            href="https://github.com/LanzLinag"
+            href="https://github.com/LanzLinag/Lyrics-RAG"
             target="_blank"
             rel="noopener noreferrer"
             className="p-6 bg-gray-800 rounded-xl hover:bg-gray-700 transition flex flex-col items-start border border-gray-700"
           >
             <FaBrain className="text-3xl text-purple-400 mb-4" />
-            <h3 className="font-bold text-xl text-white">Billboard Lyrics RAG (2026)</h3>
+            <h3 className="font-bold text-xl text-white">Billboard Lyrics Agentic RAG (2026)</h3>
             <p className="mt-2 text-gray-300">
-              Built a RAG app over ~6,000 Billboard Hot 100 songs using sentence-transformers, PostgreSQL/pgvector, local LLM (Ollama), Docker, and Streamlit.
+              Agentic RAG over ~6,000 Billboard Hot 100 songs. A LangChain agent with a local LLM (Ollama) routes each
+              question to semantic search (sentence-transformers, PostgreSQL/pgvector), exact-word SQL search, or word
+              statistics. Served through FastAPI with an n8n chat workflow and a Streamlit interface; tool routing
+              tested on a 17-question set (17/17 across 3 runs).
             </p>
           </a>
 
