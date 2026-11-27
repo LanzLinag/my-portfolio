@@ -186,11 +186,6 @@ export default function Home() {
               and weekly reports run as n8n workflows in Docker. Accuracy was measured on a 22-question test set
               across 2 models, 3 prompt versions, and direct SQL vs. MCP.
             </p>
-            <p className="mt-2 text-gray-400 text-sm">
-              Key findings: prompt tuning improved results on practice questions but not on held-out ones, MCP
-              tools made no measurable accuracy difference, and a flaw in the grader was caught by checking
-              answers by hand.
-            </p>
           </a>
 
           <a
