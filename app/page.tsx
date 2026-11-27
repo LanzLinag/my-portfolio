@@ -13,6 +13,8 @@ import {
   FaRobot,
   FaServer,
   FaProjectDiagram,
+  FaPlug,
+  FaClipboardCheck,
 } from "react-icons/fa";
 import {
   SiDjango,
@@ -51,10 +53,12 @@ export default function Home() {
         <h2 className="text-3xl font-semibold mb-4 text-blue-400">🚀 About Me</h2>
         <p className="text-lg leading-relaxed text-gray-300">
           Computer Engineering graduate specializing in AI, machine learning, and data analytics.
-          Proven hands-on experience building an agentic Retrieval-Augmented Generation (RAG) application
-          with LangChain, vector databases (pgvector), and local LLMs, served through FastAPI and automated
-          with n8n, alongside computer vision model training (YOLOv8) and full-stack web development
-          (Django/React). Proficient in data extraction, cleaning, and analysis using SQL, pandas, and Excel.
+          Proven hands-on experience building and evaluating agentic applications: an agentic
+          Retrieval-Augmented Generation (RAG) app with LangChain, vector databases (pgvector), and
+          local LLMs, and an n8n + MCP agent over a SQL database, with measured accuracy and security
+          checks. Also experienced in computer vision model training (YOLOv8) and full-stack web
+          development (Django/React). Proficient in data extraction, cleaning, and analysis using SQL,
+          pandas, and Excel.
         </p>
       </section>
 
@@ -70,6 +74,12 @@ export default function Home() {
           </div>
           <div className="flex flex-col items-center">
             <FaRobot className="text-4xl text-pink-400 mb-2" /> LangChain Agents & Ollama
+          </div>
+          <div className="flex flex-col items-center">
+            <FaPlug className="text-4xl text-indigo-400 mb-2" /> MCP (Model Context Protocol)
+          </div>
+          <div className="flex flex-col items-center">
+            <FaClipboardCheck className="text-4xl text-emerald-400 mb-2" /> LLM Evaluation
           </div>
           <div className="flex flex-col items-center">
             <SiPostgresql className="text-4xl text-blue-400 mb-2" /> pgvector / Supabase
@@ -125,6 +135,9 @@ export default function Home() {
           <div className="flex flex-col items-center">
             <SiGooglecolab className="text-4xl text-yellow-400 mb-2" /> Google Colab
           </div>
+          <div className="flex flex-col items-center">
+            <FaCode className="text-4xl text-amber-400 mb-2" /> Claude
+          </div>
         </div>
       </section>
 
@@ -159,6 +172,28 @@ export default function Home() {
         </h2>
         <div className="grid gap-8 md:grid-cols-2">
           <a
+            href="https://github.com/LanzLinag/Regional-Game-Market-Analyst"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="md:col-span-2 p-6 bg-gray-800 rounded-xl hover:bg-gray-700 transition flex flex-col items-start border border-gray-700"
+          >
+            <FaProjectDiagram className="text-3xl text-rose-400 mb-4" />
+            <h3 className="font-bold text-xl text-white">Regional Game Market Analyst (2026)</h3>
+            <p className="mt-2 text-gray-300">
+              An n8n chat agent (local Ollama models) that answers plain-English questions about regional video
+              game sales stored in PostgreSQL. A custom MCP server gives the agent five narrow, read-only tools,
+              backed by a read-only database role, query limits, and a timeout. Ingestion, data-quality checks,
+              and weekly reports run as n8n workflows in Docker. Accuracy was measured on a 22-question test set
+              across 2 models, 3 prompt versions, and direct SQL vs. MCP.
+            </p>
+            <p className="mt-2 text-gray-400 text-sm">
+              Key findings: prompt tuning improved results on practice questions but not on held-out ones, MCP
+              tools made no measurable accuracy difference, and a flaw in the grader was caught by checking
+              answers by hand.
+            </p>
+          </a>
+
+          <a
             href="https://github.com/LanzLinag/Lyrics-RAG"
             target="_blank"
             rel="noopener noreferrer"
@@ -188,7 +223,7 @@ export default function Home() {
             </p>
           </a>
 
-                    <a
+          <a
             href="https://github.com/LanzLinag/Lyrics-Analysis"
             target="_blank"
             rel="noopener noreferrer"
